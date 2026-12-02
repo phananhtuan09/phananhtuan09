@@ -1,16 +1,16 @@
 {
   "season": 2026,
-  "xp": 832,
-  "commits": 576,
-  "prs": 134,
+  "xp": 834,
+  "commits": 577,
+  "prs": 135,
   "reviews": 1,
   "issues": 49,
   "repos": 60,
   "longest_streak": 21,
   "current_streak": 1,
-  "active_days": 154,
+  "active_days": 155,
   "repos_contributed": 16,
-  "merged_prs_all_time": 139,
+  "merged_prs_all_time": 140,
   "followers": 0,
   "years_on_github": 5,
   "sample": false,
@@ -1859,6 +1859,14 @@
     ],
     [
       "2026-12-01",
+      0
+    ],
+    [
+      "2026-12-02",
+      2
+    ],
+    [
+      "2026-12-03",
       0
     ]
   ]
