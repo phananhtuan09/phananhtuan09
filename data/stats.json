@@ -1,14 +1,14 @@
 {
   "season": 2026,
-  "xp": 843,
+  "xp": 845,
   "commits": 583,
-  "prs": 138,
+  "prs": 140,
   "reviews": 1,
   "issues": 49,
   "repos": 60,
   "longest_streak": 21,
-  "current_streak": 2,
-  "active_days": 156,
+  "current_streak": 3,
+  "active_days": 157,
   "repos_contributed": 16,
   "merged_prs_all_time": 142,
   "followers": 0,
@@ -1871,6 +1871,10 @@
     ],
     [
       "2026-12-04",
+      2
+    ],
+    [
+      "2026-12-05",
       0
     ]
   ]
